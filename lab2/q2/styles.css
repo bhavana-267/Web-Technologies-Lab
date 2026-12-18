@@ -5,7 +5,6 @@
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-/* centre the form in the page */
 body {
   min-height: 100vh;
   background: #fff;
@@ -100,7 +99,6 @@ textarea {
   resize: vertical;
 }
 
-/* radio + checkbox groups */
 .options {
   display: flex;
   flex-wrap: wrap;
@@ -121,7 +119,6 @@ textarea {
   height: 15px;
 }
 
-/* income slider */
 .range-wrap {
   display: flex;
   align-items: center;
@@ -149,7 +146,6 @@ textarea {
   color: #222;
 }
 
-/* footer */
 .card-footer {
   background: #eef0f2;
   border-top: 1px solid #ddd;
